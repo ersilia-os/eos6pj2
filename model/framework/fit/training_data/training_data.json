@@ -1,0 +1,36 @@
+{
+  "eos_id": "eos6pj2",
+  "slug": "nafm-embeddings",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "pointers_only",
+  "caveat": "The published file has 689,983 SMILES, while the paper says about 0.6 million. The authors cleaned them from the October 2024 release of COCONUT.",
+  "licence_note": "COCONUT is CC0. The authors' figshare deposit is CC BY 4.0, so their copy asks for attribution. CC0 is kept from the October record.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "coconut-nafm-pretrain",
+      "status": "pointer",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "COCONUT natural products, release 10-2024, as prepared by the NaFM authors (pretrain_smiles.pkl)",
+      "n_compounds": 689983,
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "Public file of 58 MB, so it is linked.",
+      "dataset_url": "https://ndownloader.figshare.com/files/54346556",
+      "data_license": "CC0-1.0",
+      "data_license_source": "https://coconut.naturalproducts.net/about",
+      "data_license_basis": "database-terms",
+      "evidence": "figshare 28980254 describes pretrain_smiles.pkl as the data used for pretraining, from COCONUT; SMILES counted in the file (md5 db0b3cbf) without loading it. Paper (arXiv 2503.17656): about 0.6 million samples. raw_data/raw/filter.py in TomAIDD/NaFM-Official (commit 23aa34a) reads coconut_complete-10-2024.csv.",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
